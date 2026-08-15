@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "db749c70389ce88edd23297c8ac0891e",
+    "content-hash": "876c2faa3269cc3c00d73b4acbfca349",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -5035,11 +5035,17 @@
         },
         {
             "name": "ronappleton/php-geojson",
-            "version": "1.0.0",
-            "dist": {
-                "type": "path",
-                "url": "../php-geojson",
+            "version": "v1.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/ronappleton/php-geojson.git",
                 "reference": "ed826494ec1e7c15c20f53d6515e47f871ee15ed"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/ronappleton/php-geojson/zipball/ed826494ec1e7c15c20f53d6515e47f871ee15ed",
+                "reference": "ed826494ec1e7c15c20f53d6515e47f871ee15ed",
+                "shasum": ""
             },
             "require": {
                 "php": ">=8.1"
@@ -5056,22 +5062,7 @@
                     "RonAppleton\\GeoJson\\": "src/"
                 }
             },
-            "autoload-dev": {
-                "psr-4": {
-                    "RonAppleton\\GeoJson\\Tests\\": "tests/"
-                }
-            },
-            "scripts": {
-                "test": [
-                    "phpunit"
-                ],
-                "cs": [
-                    "phpcs --standard=ruleset.xml src tests"
-                ],
-                "cs:fix": [
-                    "phpcbf --standard=ruleset.xml src tests"
-                ]
-            },
+            "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "MIT"
             ],
@@ -5082,18 +5073,25 @@
                 }
             ],
             "description": "GeoJSON object builder.",
-            "transport-options": {
-                "symlink": true,
-                "relative": true
-            }
+            "support": {
+                "issues": "https://github.com/ronappleton/php-geojson/issues",
+                "source": "https://github.com/ronappleton/php-geojson/tree/v1.0.0"
+            },
+            "time": "2026-08-13T21:26:18+00:00"
         },
         {
             "name": "ronappleton/tile38-php-client",
-            "version": "1.0.0",
+            "version": "v1.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/ronappleton/tile38-php-client.git",
+                "reference": "d01e8a942b2c33b8b5b4d7a9a8d5f811fb38494a"
+            },
             "dist": {
-                "type": "path",
-                "url": "../tile38-php-client",
-                "reference": "9abca7123cebc4a288012cd60dc0ce2bc31b373a"
+                "type": "zip",
+                "url": "https://api.github.com/repos/ronappleton/tile38-php-client/zipball/d01e8a942b2c33b8b5b4d7a9a8d5f811fb38494a",
+                "reference": "d01e8a942b2c33b8b5b4d7a9a8d5f811fb38494a",
+                "shasum": ""
             },
             "require": {
                 "ext-redis": "*",
@@ -5112,25 +5110,7 @@
                     "Ronappleton\\Tile38PhpClient\\": "src/"
                 }
             },
-            "autoload-dev": {
-                "psr-4": {
-                    "Ronappleton\\Tile38PhpClient\\Tests\\": "tests/"
-                }
-            },
-            "scripts": {
-                "test": [
-                    "phpunit"
-                ],
-                "test:integration": [
-                    "phpunit --configuration phpunit-integration.xml"
-                ],
-                "cs": [
-                    "phpcs --standard=ruleset.xml src tests"
-                ],
-                "cs:fix": [
-                    "phpcbf --standard=ruleset.xml src tests"
-                ]
-            },
+            "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "MIT"
             ],
@@ -5141,10 +5121,11 @@
                 }
             ],
             "description": "A php client for the Tile38 Ultra Fast Geospatial Database",
-            "transport-options": {
-                "symlink": true,
-                "relative": true
-            }
+            "support": {
+                "issues": "https://github.com/ronappleton/tile38-php-client/issues",
+                "source": "https://github.com/ronappleton/tile38-php-client/tree/v1.1.0"
+            },
+            "time": "2026-08-15T00:01:36+00:00"
         },
         {
             "name": "spomky-labs/cbor-php",

@@ -8,7 +8,7 @@ web
 
 ## Stack
 
-Greenfield, user-confirmed: Laravel 13 (latest) + Vue 3 + Inertia 2 + TypeScript + Tailwind CSS 4, MapLibre GL for the map, Laravel Reverb for real-time, Pest for tests, Docker Compose + Makefile for DX. The tile38-php-client and its php-geojson dependency are wired as Composer `path` repositories (symlinked) so the demo always runs the local client code, not a Packagist snapshot. Tile38 pinned to `1.38.0` (latest; also the client's top tested version). SQLite for trivial Laravel state; Tile38 is the real data store.
+Greenfield, user-confirmed: Laravel 13 (latest) + Vue 3 + Inertia 2 + TypeScript + Tailwind CSS 4, MapLibre GL for the map, Laravel Reverb for real-time, Pest for tests, Docker Compose + Makefile for DX. The tile38-php-client and its php-geojson dependency are installed from Packagist like any normal Composer dependency (no local path repos). Tile38 pinned to `1.38.0` (latest; also the client's top tested version). SQLite for trivial Laravel state; Tile38 is the real data store.
 
 ## Users
 

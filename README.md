@@ -36,9 +36,8 @@ docker-compose.yml  tile38, app, reverb, simulator
 Makefile
 ```
 
-The `tile38-php-client` and `php-geojson` packages are wired as Composer `path`
-repositories pointing at the sibling directories, so the demo runs the local
-client code. Re-run `composer update` after pulling changes into either package.
+The `tile38-php-client` and `php-geojson` packages are installed from
+Packagist like any other dependency — no local paths, no private repos.
 
 ## Real-time pipeline
 

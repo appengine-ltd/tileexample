@@ -41,8 +41,6 @@ services:
     working_dir: /app
     volumes:
       - ./backend:/app
-      - ../tile38-php-client:/tile38-php-client
-      - ../php-geojson:/php-geojson
     environment: *app_env
     ports:
       - "8000:8000"
@@ -58,8 +56,6 @@ services:
     working_dir: /app
     volumes:
       - ./backend:/app
-      - ../tile38-php-client:/tile38-php-client
-      - ../php-geojson:/php-geojson
     environment: *app_env
     ports:
       - "8080:8080"
@@ -74,8 +70,6 @@ services:
     working_dir: /app
     volumes:
       - ./backend:/app
-      - ../tile38-php-client:/tile38-php-client
-      - ../php-geojson:/php-geojson
     environment: *app_env
     depends_on:
       - tile38

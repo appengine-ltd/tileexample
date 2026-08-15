@@ -119,10 +119,10 @@ default.
 
 - Stack: Laravel 13 + Inertia 3 + Vue 3 + TypeScript + Tailwind CSS 4 +
   MapLibre GL 5 + Laravel Reverb + Pest + Vitest, all in Docker.
-- The tile38-php-client and php-geojson packages are Composer `path`
-  repositories (symlinked) — the demo runs the local client code.
-- `@method` annotations were added to the client's `Tile38` class so PHPStan
-  (and IDEs) understand its fluent magic `__call` API.
+- The tile38-php-client and php-geojson packages are installed from Packagist
+  as normal Composer dependencies (no local path repos).
+- `@method` annotations on the client's `Tile38` class (shipped in v1.1.0) let
+  PHPStan (and IDEs) understand its fluent magic `__call` API.
 
 ## Verified
 
