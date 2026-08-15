@@ -1,0 +1,86 @@
+name: tileexample
+
+x-app-env: &app_env
+  APP_ENV: local
+  APP_DEBUG: "true"
+  APP_URL: http://localhost:8000
+  DB_CONNECTION: sqlite
+  QUEUE_CONNECTION: sync
+  BROADCAST_CONNECTION: reverb
+  CACHE_STORE: file
+  SESSION_DRIVER: file
+  PHP_CLI_SERVER_WORKERS: "4"
+  TILE38_HOST: tile38
+  TILE38_PORT: "9851"
+  REVERB_APP_ID: localhost
+  REVERB_APP_KEY: tileexample-key
+  REVERB_APP_SECRET: tileexample-secret
+  REVERB_SERVER_HOST: reverb
+  REVERB_SERVER_PORT: "8080"
+  REVERB_HOST: reverb
+  REVERB_PORT: "8080"
+  REVERB_SCHEME: http
+  VITE_REVERB_HOST: 127.0.0.1
+  VITE_REVERB_PORT: "8080"
+  VITE_REVERB_APP_KEY: tileexample-key
+  VITE_REVERB_SCHEME: http
+
+services:
+  tile38:
+    image: tile38/tile38:1.38.0
+    container_name: tileexample-tile38
+    ports:
+      - "9851:9851"
+    volumes:
+      - tile38data:/data
+
+  app:
+    build: ./docker/php
+    container_name: tileexample-app
+    user: "${APP_UID:-1000}:${APP_GID:-1000}"
+    working_dir: /app
+    volumes:
+      - ./backend:/app
+      - ../tile38-php-client:/tile38-php-client
+      - ../php-geojson:/php-geojson
+    environment: *app_env
+    ports:
+      - "8000:8000"
+    depends_on:
+      - tile38
+      - reverb
+    command: php -S 0.0.0.0:8000 -t public server.php
+
+  reverb:
+    build: ./docker/php
+    container_name: tileexample-reverb
+    user: "${APP_UID:-1000}:${APP_GID:-1000}"
+    working_dir: /app
+    volumes:
+      - ./backend:/app
+      - ../tile38-php-client:/tile38-php-client
+      - ../php-geojson:/php-geojson
+    environment: *app_env
+    ports:
+      - "8080:8080"
+    depends_on:
+      - tile38
+    command: php artisan reverb:start --host=0.0.0.0 --port=8080
+
+  simulator:
+    build: ./docker/php
+    container_name: tileexample-simulator
+    user: "${APP_UID:-1000}:${APP_GID:-1000}"
+    working_dir: /app
+    volumes:
+      - ./backend:/app
+      - ../tile38-php-client:/tile38-php-client
+      - ../php-geojson:/php-geojson
+    environment: *app_env
+    depends_on:
+      - tile38
+    command: php artisan demo:simulate
+    restart: unless-stopped
+
+volumes:
+  tile38data:
