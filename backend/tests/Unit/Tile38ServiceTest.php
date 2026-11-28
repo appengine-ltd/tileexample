@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 use App\Services\Tile38Service;
-use Ronappleton\Tile38PhpClient\Clients\Tile38;
+use AppEngine\Tile38PhpClient\Clients\Tile38;
 use Tests\Support\RedisStub;
 
 function service(RedisStub $redis): Tile38Service

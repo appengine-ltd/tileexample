@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 use App\Services\Tile38Service;
-use Ronappleton\Tile38PhpClient\Clients\Tile38;
+use AppEngine\Tile38PhpClient\Clients\Tile38;
 
 /**
  * Real round-trips against the compose Tile38 instance. Skips when no server
