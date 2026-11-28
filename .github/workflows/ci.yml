@@ -13,6 +13,7 @@ permissions:
 jobs:
   ci:
     runs-on: [self-hosted, Linux, X64, appengine-security]
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     env:
       BROADCAST_CONNECTION: log
     strategy:
