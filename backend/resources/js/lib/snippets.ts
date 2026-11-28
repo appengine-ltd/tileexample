@@ -114,8 +114,8 @@ $tile38->output('json');`,
         title: 'Quick start',
         caption: 'The whole demo — write a point, search it, fence it — in a few fluent lines.',
         lang: 'php',
-        code: `use Ronappleton\Tile38PhpClient\Clients\Tile38;
-use Ronappleton\Tile38PhpClient\Commands\Objects\Point;
+        code: `use AppEngine\Tile38PhpClient\Clients\Tile38;
+use AppEngine\Tile38PhpClient\Commands\Objects\Point;
 
 $tile38 = new Tile38('127.0.0.1', 9851);
 

@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Tests\Support;
 
 use App\Services\Tile38Service;
-use Ronappleton\Tile38PhpClient\Clients\Tile38;
+use AppEngine\Tile38PhpClient\Clients\Tile38;
 
 /**
  * Deterministic stand-in for Tile38Service used by feature tests.

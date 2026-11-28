@@ -10,11 +10,11 @@ use AppEngine\GeoJson\Enums\GeoJsonType;
 use AppEngine\GeoJson\Objects\Factory;
 use AppEngine\GeoJson\Objects\Point as GeoPoint;
 use AppEngine\GeoJson\Objects\Polygon as GeoPolygon;
-use Ronappleton\Tile38PhpClient\Clients\Tile38;
-use Ronappleton\Tile38PhpClient\Commands\Objects\Bounds;
-use Ronappleton\Tile38PhpClient\Commands\Objects\Circle;
-use Ronappleton\Tile38PhpClient\Commands\Objects\GeoJson;
-use Ronappleton\Tile38PhpClient\Commands\Objects\Point;
+use AppEngine\Tile38PhpClient\Clients\Tile38;
+use AppEngine\Tile38PhpClient\Commands\Objects\Bounds;
+use AppEngine\Tile38PhpClient\Commands\Objects\Circle;
+use AppEngine\Tile38PhpClient\Commands\Objects\GeoJson;
+use AppEngine\Tile38PhpClient\Commands\Objects\Point;
 
 use function array_map;
 use function count;
