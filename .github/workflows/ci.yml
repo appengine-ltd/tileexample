@@ -39,10 +39,30 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Install and build application
+      - name: Install PHP dependencies
         working-directory: backend
-        run: composer setup
+        run: composer install --no-interaction --prefer-dist
+
+      - name: Prepare Laravel application
+        working-directory: backend
+        run: |
+          cp .env.example .env
+          php artisan key:generate
+
+      - name: Install frontend dependencies
+        working-directory: backend
+        run: npm ci
+
+      - name: Generate Wayfinder types
+        working-directory: backend
+        run: php artisan wayfinder:generate --skip-database --with-form
+        env:
+          VIEW_COMPILED_PATH: /tmp
 
       - name: Run CI checks
         working-directory: backend
         run: composer ci:check
+
+      - name: Build frontend
+        working-directory: backend
+        run: npm run build
