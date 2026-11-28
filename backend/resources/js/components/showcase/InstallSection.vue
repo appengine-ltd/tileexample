@@ -32,7 +32,7 @@ const VERSIONS = ['1.13.0', '1.17.0', '1.22.0', '1.25.0', '1.30.0', '1.33.0', '1
                     Run it in two commands
                 </h2>
                 <p class="mt-3 font-sans text-sm leading-relaxed text-slate-400">
-                    A fluent API over Tile38's real-time geospatial engine. PHP 8.1+, one dependency, and a
+                    A fluent API over Tile38's real-time geospatial engine. PHP 8.3+, one dependency, and a
                     full integration suite behind every command.
                 </p>
             </div>
@@ -70,7 +70,7 @@ const VERSIONS = ['1.13.0', '1.17.0', '1.22.0', '1.25.0', '1.30.0', '1.33.0', '1
 
                     <div class="grid gap-3 sm:grid-cols-2">
                         <a
-                            href="https://github.com/ronappleton/tile38-php-client"
+                            href="https://github.com/appengine-ltd/tile38-php-client"
                             target="_blank"
                             rel="noopener"
                             class="group flex items-center justify-between rounded-md border border-border/70 bg-background px-4 py-3 transition-colors hover:border-teal-400/40"

@@ -4,7 +4,7 @@ import { ref } from 'vue';
 const copied = ref(false);
 
 const LINKS = [
-    { href: 'https://github.com/ronappleton/tile38-php-client', label: 'GitHub' },
+    { href: 'https://github.com/appengine-ltd/tile38-php-client', label: 'GitHub' },
     { href: 'https://packagist.org/packages/ronappleton/tile38-php-client', label: 'Packagist' },
     { href: 'http://localhost:3000', label: 'Docs' },
 ];

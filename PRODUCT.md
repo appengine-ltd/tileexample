@@ -34,11 +34,11 @@ Runs locally via `make up` (Docker Compose): Tile38 1.38.0, Laravel app, Reverb 
 - Secondary capabilities surfaced in a multi-scenario playground: store locator, delivery radius, geofence alerts, IoT roaming, webhooks; plus capability sections for Lua scripting (EVAL) and replication (FOLLOW).
 - Multi-version compatibility is a documented client strength (tested against Tile38 1.13–1.38); the showcase pins 1.38.0.
 - Demo fleet data is synthetic and simulated, and must be labeled as such anywhere a visitor could mistake it for real telemetry.
-- The client requires PHP >= 8.1 and ext-redis; the showcase uses PHP 8.5.
+- The client and showcase support PHP 8.3 and later; the showcase container uses PHP 8.5 with ext-redis.
 
 ## Brand Commitments
 
-- Product name/reference: `ronappleton/tile38-php-client` (Packagist), author Ron Appleton.
+- Product name/reference: `ronappleton/tile38-php-client` (Packagist), maintained by App Engine Ltd.
 - Inherit the client's pinned brand world (docs DESIGN.md): teal-green-on-near-black (`#0d1615` ground, `#2dd4bf` teal accent, `#fbbf24` amber survey accent, warm map-paper light `#f5f7f2`); topographic-contour + grid/tile geometry as pure linework (never illustration); Familjen Grotesk (display), IBM Plex Sans (body/UI), JetBrains Mono (code); self-hosted faces, no runtime network.
 - Contrast-verified tokens (>= 4.5:1 body, >= 3:1 large).
 

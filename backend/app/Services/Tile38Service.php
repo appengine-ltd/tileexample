@@ -6,10 +6,10 @@ namespace App\Services;
 
 use const JSON_THROW_ON_ERROR;
 
-use RonAppleton\GeoJson\Enums\GeoJsonType;
-use RonAppleton\GeoJson\Objects\Factory;
-use RonAppleton\GeoJson\Objects\Point as GeoPoint;
-use RonAppleton\GeoJson\Objects\Polygon as GeoPolygon;
+use AppEngine\GeoJson\Enums\GeoJsonType;
+use AppEngine\GeoJson\Objects\Factory;
+use AppEngine\GeoJson\Objects\Point as GeoPoint;
+use AppEngine\GeoJson\Objects\Polygon as GeoPolygon;
 use Ronappleton\Tile38PhpClient\Clients\Tile38;
 use Ronappleton\Tile38PhpClient\Commands\Objects\Bounds;
 use Ronappleton\Tile38PhpClient\Commands\Objects\Circle;
