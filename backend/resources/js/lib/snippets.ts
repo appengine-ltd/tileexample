@@ -102,11 +102,11 @@ $tile38->output('json');`,
     install: {
         id: 'install',
         title: 'Install',
-        caption: 'Drop-in for any PHP >= 8.1 app with ext-redis.',
+        caption: 'Drop-in for any PHP 8.3+ app with ext-redis.',
         lang: 'bash',
         code: `composer require ronappleton/tile38-php-client
 
-# PHP >= 8.1 · ext-redis · php-geojson (bundled)`,
+# PHP >= 8.3 · ext-redis · php-geojson (bundled)`,
     },
 
     quickstart: {

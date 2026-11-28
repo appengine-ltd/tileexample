@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "876c2faa3269cc3c00d73b4acbfca349",
+    "content-hash": "c2e59ad0a41546fbcccbc566faef3d32",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -5035,20 +5035,20 @@
         },
         {
             "name": "ronappleton/php-geojson",
-            "version": "v1.0.0",
+            "version": "dev-master",
             "source": {
                 "type": "git",
-                "url": "https://github.com/ronappleton/php-geojson.git",
-                "reference": "ed826494ec1e7c15c20f53d6515e47f871ee15ed"
+                "url": "https://github.com/appengine-ltd/php-geojson.git",
+                "reference": "affa6d3f11b279fe0ec1fa9cbb12ae54ea546d04"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ronappleton/php-geojson/zipball/ed826494ec1e7c15c20f53d6515e47f871ee15ed",
-                "reference": "ed826494ec1e7c15c20f53d6515e47f871ee15ed",
+                "url": "https://api.github.com/repos/appengine-ltd/php-geojson/zipball/affa6d3f11b279fe0ec1fa9cbb12ae54ea546d04",
+                "reference": "affa6d3f11b279fe0ec1fa9cbb12ae54ea546d04",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.1"
+                "php": ">=8.3"
             },
             "require-dev": {
                 "phpunit/phpunit": "^10.5",
@@ -5056,13 +5056,34 @@
                 "squizlabs/php_codesniffer": "^3.8",
                 "webimpress/coding-standard": "^1.3"
             },
+            "default-branch": true,
             "type": "library",
-            "autoload": {
-                "psr-4": {
-                    "RonAppleton\\GeoJson\\": "src/"
+            "extra": {
+                "branch-alias": {
+                    "dev-2.x": "2.0.x-dev"
                 }
             },
-            "notification-url": "https://packagist.org/downloads/",
+            "autoload": {
+                "psr-4": {
+                    "AppEngine\\GeoJson\\": "src/"
+                }
+            },
+            "autoload-dev": {
+                "psr-4": {
+                    "AppEngine\\GeoJson\\Tests\\": "tests/"
+                }
+            },
+            "scripts": {
+                "test": [
+                    "phpunit"
+                ],
+                "cs": [
+                    "phpcs --standard=ruleset.xml src tests"
+                ],
+                "cs:fix": [
+                    "phpcbf --standard=ruleset.xml src tests"
+                ]
+            },
             "license": [
                 "MIT"
             ],
@@ -5073,30 +5094,26 @@
                 }
             ],
             "description": "GeoJSON object builder.",
-            "support": {
-                "issues": "https://github.com/ronappleton/php-geojson/issues",
-                "source": "https://github.com/ronappleton/php-geojson/tree/v1.0.0"
-            },
-            "time": "2026-08-13T21:26:18+00:00"
+            "time": "2026-11-28T13:16:18+00:00"
         },
         {
             "name": "ronappleton/tile38-php-client",
-            "version": "v1.1.0",
+            "version": "2.x-dev",
             "source": {
                 "type": "git",
-                "url": "https://github.com/ronappleton/tile38-php-client.git",
-                "reference": "d01e8a942b2c33b8b5b4d7a9a8d5f811fb38494a"
+                "url": "https://github.com/appengine-ltd/tile38-php-client.git",
+                "reference": "fb9f6c0f901009e032123e0d0d20b17a1414c4b3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ronappleton/tile38-php-client/zipball/d01e8a942b2c33b8b5b4d7a9a8d5f811fb38494a",
-                "reference": "d01e8a942b2c33b8b5b4d7a9a8d5f811fb38494a",
+                "url": "https://api.github.com/repos/appengine-ltd/tile38-php-client/zipball/fb9f6c0f901009e032123e0d0d20b17a1414c4b3",
+                "reference": "fb9f6c0f901009e032123e0d0d20b17a1414c4b3",
                 "shasum": ""
             },
             "require": {
                 "ext-redis": "*",
-                "php": ">=8.1",
-                "ronappleton/php-geojson": "^1.0"
+                "php": ">=8.3",
+                "ronappleton/php-geojson": "^2.0@dev"
             },
             "require-dev": {
                 "phpunit/phpunit": "^10.5",
@@ -5105,12 +5122,35 @@
                 "webimpress/coding-standard": "^1.3"
             },
             "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-2.x": "2.0.x-dev"
+                }
+            },
             "autoload": {
                 "psr-4": {
                     "Ronappleton\\Tile38PhpClient\\": "src/"
                 }
             },
-            "notification-url": "https://packagist.org/downloads/",
+            "autoload-dev": {
+                "psr-4": {
+                    "Ronappleton\\Tile38PhpClient\\Tests\\": "tests/"
+                }
+            },
+            "scripts": {
+                "test": [
+                    "phpunit"
+                ],
+                "test:integration": [
+                    "phpunit --configuration phpunit-integration.xml"
+                ],
+                "cs": [
+                    "phpcs --standard=ruleset.xml src tests"
+                ],
+                "cs:fix": [
+                    "phpcbf --standard=ruleset.xml src tests"
+                ]
+            },
             "license": [
                 "MIT"
             ],
@@ -5121,11 +5161,7 @@
                 }
             ],
             "description": "A php client for the Tile38 Ultra Fast Geospatial Database",
-            "support": {
-                "issues": "https://github.com/ronappleton/tile38-php-client/issues",
-                "source": "https://github.com/ronappleton/tile38-php-client/tree/v1.1.0"
-            },
-            "time": "2026-08-15T00:01:36+00:00"
+            "time": "2026-11-28T13:03:36+00:00"
         },
         {
             "name": "spomky-labs/cbor-php",
@@ -12072,14 +12108,24 @@
             "time": "2025-12-08T11:19:18+00:00"
         }
     ],
-    "aliases": [],
+    "aliases": [
+        {
+            "package": "ronappleton/php-geojson",
+            "version": "9999999-dev",
+            "alias": "2.0.x-dev",
+            "alias_normalized": "2.0.9999999.9999999-dev"
+        }
+    ],
     "minimum-stability": "stable",
-    "stability-flags": {},
+    "stability-flags": {
+        "ronappleton/php-geojson": 20,
+        "ronappleton/tile38-php-client": 20
+    },
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
         "php": "^8.3"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }

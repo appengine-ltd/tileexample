@@ -1,7 +1,7 @@
 <script setup lang="ts">
 const LINKS = [
-    { href: 'https://github.com/ronappleton/tile38-php-client', label: 'tile38-php-client' },
-    { href: 'https://github.com/ronappleton/php-geojson', label: 'php-geojson' },
+    { href: 'https://github.com/appengine-ltd/tile38-php-client', label: 'tile38-php-client' },
+    { href: 'https://github.com/appengine-ltd/php-geojson', label: 'php-geojson' },
     { href: 'https://packagist.org/packages/ronappleton/tile38-php-client', label: 'Packagist' },
     { href: 'https://tile38.com', label: 'Tile38' },
     { href: 'http://localhost:3000', label: 'Documentation' },
