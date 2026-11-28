@@ -55,7 +55,7 @@ jobs:
 
       - name: Generate Wayfinder types
         working-directory: backend
-        run: php artisan wayfinder:generate --skip-database --with-form
+        run: php artisan wayfinder:generate --with-form
         env:
           VIEW_COMPILED_PATH: /tmp
 
